@@ -2,8 +2,6 @@ Welcome to the Revolutionizing-Pre-Sales-with-Generative-AI wiki!
 
 This is the project I presented on 10th October 2025 as a group assignment in DBA course with Gen AI at Golden Gate University.
 
-With over 2 decades of hands-on experience in IT Sales, Pre-Sales, Solutioning, Consulting, Business Development and Delivery across several leading IT Services and Products companies, I’ve witnessed multiple challenges associated with Pre-Sales—from ad-hoc responses to misaligned solutions and lost opportunities. Drawing on these insights, I embarked on this project to build a prototype GenAI-powered Pre-Sales Platform.
-
 **### Problem Statement**
 In today’s competitive IT landscape, responding to requests for proposals (RFPs), crafting tailored solutions, and producing polished proposals remain painfully manual and error-prone. Pre-Sales teams often spend hours sifting through complex documents, translating multilingual specifications and hunting for the right content, all under tight deadlines. Given below are some practical challenges:
 ·       Large RFP Documents with multiple pages or even multiple sub-documents
