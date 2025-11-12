@@ -43,5 +43,5 @@ Given below are the Use Cases that are part of the initial solution:
 4. Chatbot: Answers complex technical or domain queries on-demand
 5. Language Translation: Converts Arabic or French RFXs into fluent English with context.
 
-[GenAI_PreTrained_Model_C7S1_Assignment2_Group5.pdf](https://github.com/user-attachments/files/23491677/GenAI_PreTrained_Model_C7S1_Assignment2_Group5.pdf)
-
+Below is the detailed presentation for the assignment.
+[Gp5 C7 S1 Pre-trained Models & GenAI.pptx](https://github.com/user-attachments/files/23491805/Gp5.C7.S1.Pre-trained.Models.GenAI.pptx)
